@@ -2,7 +2,7 @@
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
-const APP_VERSION = 'v2.2.23';
+const APP_VERSION = 'v2.2.24';
 
 return App::config([
     'parameters' => [
